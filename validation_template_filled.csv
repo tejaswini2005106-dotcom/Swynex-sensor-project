@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (SAMPLE-0001),PASS: required fields valid; value 42 <= threshold 60,Pending run,Pending,Evidence: working_output.csv row for SAMPLE-0001; capture terminal/output screenshot
+T02,Missing or empty input (clearly labeled synthetic test),FAIL: value missing; must not be silently substituted,Pending run,Pending,Evidence: synthetic test input and output row showing missing-value error
+T03,"Constraint violation (SAMPLE-0003: value 71, threshold 56)",Threshold exceedance flag YES under documented value > threshold assumption,Pending run,Pending,Evidence: working_output.csv row for SAMPLE-0003; capture terminal/output screenshot
