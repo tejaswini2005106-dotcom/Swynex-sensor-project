@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,All valid records processed,Processed 24 records successfully,PASS,Normal input processing completed
+T02,Missing or empty input,Empty input should be rejected,No sensor records found.,PASS,Empty input rejected
+T03,Constraint violation,Negative threshold should be rejected,Negative values are not allowed.,PASS,Negative threshold rejected
